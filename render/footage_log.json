@@ -118,5 +118,37 @@
    "pictory:storyblocks:349015264"
   ]
  },
- "_note": "Stock clips used per video (lib:<library name> / pixabay:<id>). render/house.py refuses any stock clip used by another video posted within 56 days and appends each new render here. App recordings are exempt. 28 Oct-3 Nov videos (old renderer) not recorded. From 25 Nov 2026 videos are made in Pictory: stock is recorded as pictory:<getty|storyblocks>:<id> (Getty id from the /id/<n>/ path, Storyblocks stockItemId) and checked by the run itself."
+ "_note": "Stock clips used per video (lib:<library name> / pixabay:<id>). render/house.py refuses any stock clip used by another video posted within 56 days and appends each new render here. App recordings are exempt. 28 Oct-3 Nov videos (old renderer) not recorded. From 25 Nov 2026 videos are made in Pictory: stock is recorded as pictory:<getty|storyblocks>:<id> (Getty id from the /id/<n>/ path, Storyblocks stockItemId) and checked by the run itself.",
+ "2026-12-01-airbnb-or-long-let": {
+  "date": "2026-12-01",
+  "clips": [
+   "pictory:getty:2294810807",
+   "pictory:getty:2212965538",
+   "pictory:getty:2267860613"
+  ]
+ },
+ "2026-12-03-realtor-negril-occupancy": {
+  "date": "2026-12-03",
+  "clips": [
+   "pictory:getty:2208802902",
+   "pictory:getty:2278218129",
+   "pictory:getty:2166565265"
+  ]
+ },
+ "2026-12-05-airbnb-compliance-checks": {
+  "date": "2026-12-05",
+  "clips": [
+   "pictory:getty:2298725048",
+   "pictory:storyblocks:353924555",
+   "pictory:getty:2149074853"
+  ]
+ },
+ "2026-12-07-realtor-buyer-currency": {
+  "date": "2026-12-07",
+  "clips": [
+   "pictory:getty:2201882735",
+   "pictory:getty:2237838523",
+   "pictory:getty:2298717793"
+  ]
+ }
 }

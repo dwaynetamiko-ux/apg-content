@@ -1,0 +1,240 @@
+{
+ "id": "2026-12-05-airbnb-compliance-checks",
+ "style": "pictory-20oct",
+ "track": "Use case",
+ "voice": "Matilda (3017) speed 106",
+ "music": "Dub Mojito (Reggae)",
+ "app_clip": "due-diligence-compliance-checklist",
+ "pictory_preview_job": "e860d8e3-cc7b-4d19-ac52-7fe28e8144ef",
+ "tiktok_title": "Jamaica Airbnb: Compliance First",
+ "caption": "Running an Airbnb in Jamaica from the UK? Check the compliance side first 🇯🇲\n\nThe Due Diligence tab in the APG Deal Analyser (a Pro feature) is a 27-point checklist you tick off as you go: Real Estate Board licensing, Tourist Board registration for short-term rentals, GCT, tax and anti-money laundering.\n\nWhich of these would you have forgotten? 👇\n\nRun your own numbers in the APG Deal Analyser, in £, $ or J$. Free to start — link in my bio.\n\n#JamaicaProperty #JamaicanDiaspora #ShortTermRental #BuyingInJamaica #DiasporaInvestor #PropertyInvesting #RealEstateJamaica #MontegoBay",
+ "scenes": [
+  {
+   "story": "Planning to run an Airbnb in Jamaica from the UK? Check the compliance side before you start.",
+   "background": {
+    "type": "video",
+    "visualUrl": "https://media.gettyimages.com/id/2298725048/video/real-estate-conceptual-background-on-the-jamaica-flag-buying-renting-investing-and-business.mp4?b=1&s=mp4-640x640-gi&k=20&c=wiQfgo3eK-PkneeCVLP9nfLmQ3YMcOubLXm__8ACj40=",
+    "colorOverlay": {
+     "color": "#000000",
+     "opacity": 0.3
+    },
+    "settings": {
+     "mute": true
+    }
+   },
+   "elements": [
+    {
+     "type": "text",
+     "text": "APG Deal Analyser in use",
+     "top": "6%",
+     "left": "6%",
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 20,
+      "color": "#FFFFFF",
+      "case": "uppercase",
+      "decorations": [
+       "bold"
+      ],
+      "backgroundColor": "rgba(0,0,0,0)"
+     }
+    },
+    {
+     "type": "text",
+     "text": "Running an Airbnb in Jamaica from the UK?",
+     "top": "12%",
+     "left": "6%",
+     "width": "88%",
+     "maxLines": 4,
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 56,
+      "color": "#FFFFFF",
+      "decorations": [
+       "bold"
+      ],
+      "alignment": "left",
+      "backgroundColor": "rgba(0,0,0,0)",
+      "keywordColor": "#EBB66A"
+     }
+    }
+   ]
+  },
+  {
+   "story": "Licences, registration and tax are easy to miss when you're thousands of miles away.",
+   "background": {
+    "type": "video",
+    "visualUrl": "https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/rd7qAbp8Alxzmmt0j/6985390cae5a12285cebaf52-jssjwae7uh__bdd4f44ac18cd31f4568afab68eacd9f__P480.mp4?type=preview&origin=VIDEOBLOCKS&timestamp_ms=1795974758387&publicKey=NFKFzias7JkF35W3n9edUuQV1Rnn7udTDco3ZbvzlsXgiAzLXO0a15shkgbMNmXZ&organizationId=103776&apiVersion=2.0&stockItemId=353924555&resolution=480p&endUserId=718890439cf9899e412f4e3d6c8148c452fb5959&projectId=dev&searchId=364a96d4-9857-4b7b-a180-54acdd2ca028&searchPageId=429b0320-ffbc-4ed4-ab9c-5e3444bc373b",
+    "colorOverlay": {
+     "color": "#000000",
+     "opacity": 0.3
+    },
+    "settings": {
+     "mute": true
+    }
+   },
+   "elements": [
+    {
+     "type": "text",
+     "text": "The catch",
+     "top": "6%",
+     "left": "6%",
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 20,
+      "color": "#FFFFFF",
+      "case": "uppercase",
+      "decorations": [
+       "bold"
+      ],
+      "backgroundColor": "rgba(0,0,0,0)"
+     }
+    }
+   ],
+   "sceneTransition": "fade"
+  },
+  {
+   "story": "The Due Diligence tab gives you a twenty-seven point checklist: Real Estate Board licensing, Tourist Board registration for short-term rentals, GCT, tax and anti-money laundering. Tick each one off as you go.",
+   "background": {
+    "color": "#090A0E"
+   },
+   "sceneTransition": "fade",
+   "elements": [
+    {
+     "type": "video",
+     "visualUrl": "https://drive.usercontent.google.com/download?id=1ESGcqGApTyy0Y3QDsepBtexxQa7ETAa-&export=download&confirm=t",
+     "top": "3%",
+     "left": "30%",
+     "width": "40%",
+     "settings": {
+      "mute": true
+     }
+    },
+    {
+     "type": "shape",
+     "name": "rectangle",
+     "top": "55%",
+     "left": "10%",
+     "width": "80%",
+     "height": "1%",
+     "fill": "#3E8E41"
+    },
+    {
+     "type": "text",
+     "text": "27 compliance checks",
+     "top": "57%",
+     "left": "6%",
+     "width": "88%",
+     "maxLines": 2,
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 44,
+      "color": "#FFFFFF",
+      "decorations": [
+       "bold"
+      ],
+      "alignment": "center",
+      "backgroundColor": "rgba(0,0,0,0)"
+     }
+    },
+    {
+     "type": "text",
+     "text": "Licensing, Tourist Board, GCT, tax, AML",
+     "top": "65%",
+     "left": "8%",
+     "width": "84%",
+     "maxLines": 2,
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 28,
+      "color": "#8A8C90",
+      "alignment": "center",
+      "backgroundColor": "rgba(0,0,0,0)"
+     }
+    }
+   ]
+  },
+  {
+   "story": "Sort the paperwork before the first guest arrives. Follow for more ways to check a Jamaica deal.",
+   "sceneTransition": "fade",
+   "background": {
+    "type": "video",
+    "visualUrl": "https://media.gettyimages.com/id/2149074853/video/poolside-with-sunbeds-travel-destinations-nobody.mp4?b=1&s=mp4-640x640-gi&k=20&c=guqY83r_oAbRABVAV9eC7Yn-0dVDiBBxbQF3B0UvFLc=",
+    "colorOverlay": {
+     "color": "#FFFFFF",
+     "opacity": 0.55
+    },
+    "settings": {
+     "mute": true
+    }
+   },
+   "elements": [
+    {
+     "type": "text",
+     "text": "“",
+     "top": "14%",
+     "left": "8%",
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 160,
+      "color": "#2D7045",
+      "decorations": [
+       "bold"
+      ],
+      "backgroundColor": "rgba(0,0,0,0)"
+     }
+    },
+    {
+     "type": "text",
+     "text": "Sort the paperwork before the first guest arrives.",
+     "top": "40%",
+     "left": "8%",
+     "width": "84%",
+     "maxLines": 4,
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 52,
+      "color": "#2D7045",
+      "decorations": [
+       "bold"
+      ],
+      "alignment": "left",
+      "backgroundColor": "rgba(0,0,0,0)"
+     }
+    }
+   ]
+  },
+  {
+   "story": "Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio.",
+   "hideSubtitles": true,
+   "sceneTransition": "fade",
+   "background": {
+    "color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "type": "image",
+     "visualUrl": "https://dg516uv4r33q1.cloudfront.net/public/clients/Google_104700393686932564698/Google_104700393686932564698/024b7237-a36e-47a0-94af-560a876b49c1/apg-logo.png",
+     "top": "30%",
+     "left": "20%",
+     "width": "60%"
+    },
+    {
+     "type": "text",
+     "text": "Free to start. Link in my bio.",
+     "top": "62%",
+     "left": "10%",
+     "width": "80%",
+     "maxLines": 1,
+     "style": {
+      "fontFamily": "DM Sans",
+      "fontSize": 32,
+      "color": "#1A1A1A",
+      "alignment": "center",
+      "backgroundColor": "rgba(0,0,0,0)"
+     }
+    }
+   ]
+  }
+ ]
+}
