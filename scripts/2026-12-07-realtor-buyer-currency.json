@@ -13,10 +13,10 @@
    "story": "Realtors in Jamaica: your buyer in London thinks in pounds, and their family in New York thinks in US dollars.",
    "background": {
     "type": "video",
-    "visualUrl": "https://media.gettyimages.com/id/2201882735/video/aerial-view-of-kingston-harbor-with-mountains.mp4?b=1&s=mp4-640x640-gi&k=20&c=rrebG_si2s6cxA73XiN1Ymivbi7mKjuTcqWnQka3peM=",
+    "visualUrl": "https://d1mmmaei2a3xig.cloudfront.net/videos/user/Google_104700393686932564698/c88606cd-4ec3-4d33-8341-7f88d93979ad.mp4",
     "colorOverlay": {
      "color": "#000000",
-     "opacity": 0.3
+     "opacity": 0.15
     },
     "settings": {
      "mute": true
@@ -236,5 +236,6 @@
     }
    ]
   }
- ]
+ ],
+ "note": "1 Dec 2026: opener swapped to a vertical AI clip (pixverse5.6, 9:16, 8s, no audio) for the realtor final test"
 }

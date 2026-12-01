@@ -13,10 +13,10 @@
    "story": "Realtors in Jamaica: your overseas buyer wants a Negril Airbnb and asks how often it would actually be booked.",
    "background": {
     "type": "video",
-    "visualUrl": "https://media.gettyimages.com/id/2208802902/video/top-down-shot-of-rockhouse-hotel-negril-jamaica.mp4?b=1&s=mp4-640x640-gi&k=20&c=Tzr5QaHV3kem6juVhsB0utwxq5z-46QT-Iz43xzCBbU=",
+    "visualUrl": "https://d1mmmaei2a3xig.cloudfront.net/videos/user/Google_104700393686932564698/39acab20-3bf5-4a33-bd1b-6bbe5957e72c.mp4",
     "colorOverlay": {
      "color": "#000000",
-     "opacity": 0.3
+     "opacity": 0.15
     },
     "settings": {
      "mute": true
@@ -236,5 +236,6 @@
     }
    ]
   }
- ]
+ ],
+ "note": "1 Dec 2026: opener swapped to a vertical AI clip (pixverse5.6, 9:16, 8s, no audio) for the realtor final test"
 }
