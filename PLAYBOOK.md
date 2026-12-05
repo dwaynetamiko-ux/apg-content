@@ -23,6 +23,7 @@ If something fails and can't be fixed, stop, schedule nothing that is wrong, and
 ## 1. Find the open posting slots
 - Metricool brand: blogId/brandId **7118084** (TikTok `tamiko_avenuesproperty`), timezone **Europe/London**.
 - `getScheduledPosts` from now to +21 days. Find the **last scheduled post date** (Miko also schedules his own posts — never clash with them).
+- Ignore posts with `draft: true` when finding the last scheduled post: drafts don't publish (e.g. the cancelled 7 Dec 2026 realtor video is a draft at 7 Dec 17:00, so the run starting 6 Dec still uses 7 Dec as its first slot).
 - New slots: **every other day at 17:00 Europe/London**, starting 2 days after the last scheduled post, **3–4 posts**, all within 14 days of today.
 - If the queue already reaches 10+ days ahead, make only enough to keep it ~10–14 days deep (can be zero — then just report).
 
