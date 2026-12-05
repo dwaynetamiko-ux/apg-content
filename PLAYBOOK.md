@@ -93,6 +93,8 @@ Show **what the Deal Analyser does for a diaspora buyer**, not market statistics
 
 ### Realtor track: FINAL TEST (Miko, 1 Dec 2026)
 - Results so far (TikTok Studio, from Miko's screenshots): 25 Nov Kingston video, 587 viewers, Jamaica 2.8%, UK 78.9%, average watch 3.3 s. 29 Nov Montego Bay video, 555 viewers, Jamaica 1.6%, UK 89.3%, average watch 3.7 s. Both: 0 comments, 0 shares, 0 "Realtor" DMs on TikTok, Instagram or Facebook. Instagram stories reached about 25–29 people with 0 replies. Naming a tourist hotspot did NOT lift the Jamaica share.
+- 3 Dec Negril (vertical AI opener): 185 viewers, Jamaica 3.0%, UK 84%, average watch 3.5 s, 1% watched to the end, 3 likes, 1 new follower, 0 "Realtor" DMs (Miko, 5 Dec). The headline still animated in after frame 0, and the AI opener came out hazy and grey.
+- 1 Dec use-case video (vertical flag opener, no figure in the hook): 191 viewers, average watch 2.8 s, 0 likes. A question hook with no £ figure did worse than the stat hooks (651–1,905 views).
 - The 3 Dec (Negril) and 7 Dec (currency) realtor videos are the final test, re-rendered with full-screen vertical Jamaican openers.
 - **Next run:** ask Miko for TikTok Studio screenshots (Viewers → Locations, Overview → retention) of the 3 and 7 Dec videos, and whether any "Realtor" DMs arrived. If there are no DMs and Jamaica is under 3% on both, **stop the realtor track on TikTok**: make use-case videos only (4 slots: 4 use-case; 3 slots: 3) and update this section. Miko already does realtor outreach on LinkedIn and Instagram, so TikTok doesn't need to carry it.
 - Until that decision, the realtor rules below still apply.
