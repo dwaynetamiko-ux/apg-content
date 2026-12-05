@@ -4,7 +4,7 @@
 > - **App use-case videos** (about half): a real problem a diaspora buyer has, and how the APG Deal Analyser solves it. See "Use-case track" in section 4.
 > - **Realtor videos** (about half): how Jamaican realtors use the Deal Analyser with overseas buyers. See "Realtor track" in section 4.
 >
-> With 4 slots, make 2 of each; with 3, make 2 use-case + 1 realtor. Where this note conflicts with anything below (stat scenes, "figure in the first 2 seconds", "Jamaica by the numbers", the realtor trial), **this note wins**.
+> **FROM 7 DEC 2026 (Miko, 5 Dec): 3 videos per week, every other day at 17:00: 2 use-case + 1 realtor.** Each weekly run fills exactly 3 slots (the first one 2 days after the last scheduled post, so 7, 9 and 11 Dec, then 13, 15 and 17 Dec, and so on). This replaces the old "about half each" mix and the 3–4 posts per run. Where this note conflicts with anything below (stat scenes, "figure in the first 2 seconds", "Jamaica by the numbers", the realtor trial), **this note wins**.
 
 > **FROM 25 NOV 2026 (Miko): MAKE THE WEEKLY VIDEOS IN PICTORY**, not with the GitHub renderer. All other rules in this playbook still apply unchanged: the content mix, hooks, a Jamaican first frame, no invented figures, the realtor offer line, the 8-week no-repeat footage rule, the slots, no clashes with Miko's posts, auto-publish and the report. Only production changes: Pictory stock footage (Getty/Storyblocks), the **Matilda** voice and the **20 Oct framework** (section 8). Steps 5 and 6 are replaced by **section 9**. Use the GitHub renderer only as a fallback if Pictory is unavailable, and flag it in the report.
 
@@ -97,7 +97,8 @@ Show **what the Deal Analyser does for a diaspora buyer**, not market statistics
 - 1 Dec use-case video (vertical flag opener, no figure in the hook): 191 viewers, average watch 2.8 s, 0 likes. A question hook with no £ figure did worse than the stat hooks (651–1,905 views).
 - 7 Dec realtor (currency) video CANCELLED by Miko on 5 Dec (Metricool post set to draft, script and footage log entry removed). Its opener used a flag, which Miko found underperforms.
 - The 3 Dec (Negril) and 7 Dec (currency) realtor videos were planned as the final test, re-rendered with full-screen vertical Jamaican openers.
-- **Next run:** ask Miko for TikTok Studio screenshots (Viewers → Locations, Overview → retention) of the 3 and 7 Dec videos, and whether any "Realtor" DMs arrived. If there are no DMs and Jamaica is under 3% on both, **stop the realtor track on TikTok**: make use-case videos only (4 slots: 4 use-case; 3 slots: 3) and update this section. Miko already does realtor outreach on LinkedIn and Instagram, so TikTok doesn't need to carry it.
+- **Decision (Miko, 5 Dec 2026): keep ONE realtor video per week** (with 2 use-case videos). The "stop the realtor track" rule below no longer applies. Each run, ask Miko for TikTok Studio screenshots (Viewers → Locations, Overview → retention) of the previous week's realtor video and whether any "Realtor" DMs came in, and log the results here.
+- (Superseded) **Next run:** ask Miko for TikTok Studio screenshots (Viewers → Locations, Overview → retention) of the 3 and 7 Dec videos, and whether any "Realtor" DMs arrived. If there are no DMs and Jamaica is under 3% on both, **stop the realtor track on TikTok**: make use-case videos only (4 slots: 4 use-case; 3 slots: 3) and update this section. Miko already does realtor outreach on LinkedIn and Instagram, so TikTok doesn't need to carry it.
 - Until that decision, the realtor rules below still apply.
 
 ### Realtor track (from 22 Nov 2026: about half of each run)
