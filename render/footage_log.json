@@ -142,5 +142,26 @@
    "pictory:storyblocks:353924555",
    "pictory:getty:2149074853"
   ]
+ },
+ "2026-12-07-would-you-buy-1-mandeville": {
+  "date": "2026-12-07",
+  "clips": [
+   "pictory:ai:pixverse5.6:bdee3ced-0625-4932-bb56-d850996ed787",
+   "pictory:getty:2263230315"
+  ]
+ },
+ "2026-12-09-realtor-three-currencies": {
+  "date": "2026-12-09",
+  "clips": [
+   "pictory:ai:pixverse5.6:ba0a2969-1f2c-458c-bc91-defa950e4a0a",
+   "pictory:storyblocks:353234479"
+  ]
+ },
+ "2026-12-11-airbnb-low-occupancy": {
+  "date": "2026-12-11",
+  "clips": [
+   "pictory:ai:pixverse5.6:84921642-7db6-48b9-bcd4-c13d72be3864",
+   "pictory:getty:2262159007"
+  ]
  }
 }

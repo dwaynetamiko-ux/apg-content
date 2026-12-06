@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-11-airbnb-low-occupancy",
+ "track": "Use case",
+ "music": "So Easy (Reggaeton)",
+ "pictory_preview_job": "a843f3f7-16ac-49bb-b427-aeaeec0d6f18",
+ "app_clip": "airbnb-occupancy-slider-jmd",
+ "tiktok_title": "Jamaica Airbnb: Test Low Occupancy",
+ "data": {
+  "clip_jmd": {
+   "70pct": 250696,
+   "38pct": 103678
+  },
+  "fx": {
+   "gbp_jmd": 205.42,
+   "gbp_usd": 1.2991,
+   "source": "currencyconvert.online 6 Dec 2026 (GBP/JMD 17:00 UTC, GBP/USD 07:00 UTC); cross-checked transferfees.io/tradingeconomics 4 Dec (204.86 / 1.2987)"
+  },
+  "gbp": {
+   "70pct": 1220,
+   "38pct": 505
+  },
+  "usd": {
+   "70pct": 1585,
+   "38pct": 656
+  }
+ },
+ "caption": "This Jamaica Airbnb clears about £1,220 a month at 70% booked (about $1,585 US). At 38%? About £505 ($656) 🇯🇲\n\nDrag the occupancy slider in the APG Deal Analyser and watch the cashflow on the same example short-term rental: J$250,696 a month at 70%, J$103,678 at 38%.\n\nWhat occupancy would you plan on for a Jamaica Airbnb? 👇\n\nRun your own numbers in the APG Deal Analyser, in £, $ or J$. Free to start — link in my bio.\n\n#JamaicaProperty #JamaicanDiaspora #ShortTermRental #JamaicaAirbnb #BuyingInJamaica #DiasporaInvestor #PropertyInvesting",
+ "scenes_vo": [
+  "This Jamaica Airbnb clears about twelve hundred and twenty pounds a month when it's seventy percent booked.",
+  "Drag the occupancy slider down to thirty-eight percent, and it falls to about five hundred and five pounds.",
+  "Test it at low occupancy before you buy. Follow for more.",
+  "Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio."
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:84921642-7db6-48b9-bcd4-c13d72be3864",
+  "pictory:getty:2262159007"
+ ],
+ "style": "pictory-20oct",
+ "voice": "Matilda (3017) speed 106",
+ "pictory_render_job": "f6c8fb1b-2458-4e19-b554-dd236243712d",
+ "pictory_share": "https://video.pictory.ai/f6c8fb1b-2458-4e19-b554-dd236243712d/20261206181101382USQIlnQ8Gmzp8ih",
+ "metricool_post_id": 456678243,
+ "duration_s": 24.9
+}

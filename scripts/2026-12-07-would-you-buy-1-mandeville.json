@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-07-would-you-buy-1-mandeville",
+ "track": "Would you buy this?",
+ "series": "Would you buy this? #1",
+ "music": "Kingston Dub (Reggae)",
+ "pictory_preview_job": "aac41a57-6eb6-470d-b95c-c2bf78ce248d",
+ "tiktok_title": "Would You Buy This? #1",
+ "data": {
+  "listing_id": 3116083,
+  "listing": "House, 2-bed, Mandeville, Manchester, asking J$25,000,000 (active, not stale)",
+  "median_rent_2bed_manchester_jmd": 160000,
+  "rent_sample": 21,
+  "gross_yield_pct": 7.68,
+  "fx": {
+   "gbp_jmd": 205.42,
+   "gbp_usd": 1.2991,
+   "source": "currencyconvert.online 6 Dec 2026 (GBP/JMD 17:00 UTC, GBP/USD 07:00 UTC); cross-checked transferfees.io/tradingeconomics 4 Dec (204.86 / 1.2987)"
+  },
+  "gbp": {
+   "price": 121702,
+   "rent": 779
+  },
+  "usd": {
+   "price": 158103,
+   "rent": 1012
+  }
+ },
+ "caption": "This 2-bed in Mandeville, Jamaica is £122k (about $158k US). Would you buy it? 🇯🇲\nComment BUY or PASS 👇\n\nAsking price: £122k ($158k)\nTypical 2-bed rent in Manchester: ~£779 a month ($1,012)\nGross yield: 7.7%, before costs\n\nRun your own numbers in the APG Deal Analyser, in £, $ or J$. Free to start — link in my bio.\n\n#WouldYouBuyThis #JamaicaProperty #JamaicanDiaspora #BuyingInJamaica #BuyToLet #RentalYield #Mandeville #DiasporaInvestor",
+ "scenes_vo": [
+  "This two-bed in Mandeville, Jamaica is a hundred and twenty-two thousand pounds. Similar homes rent for seven hundred and seventy-nine a month.",
+  "A seven point seven percent gross yield, before costs.",
+  "Would you buy it? Comment BUY or PASS. Follow for more.",
+  "Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio."
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:bdee3ced-0625-4932-bb56-d850996ed787",
+  "pictory:getty:2263230315"
+ ],
+ "style": "pictory-20oct",
+ "voice": "Matilda (3017) speed 106",
+ "pictory_render_job": "24e6373a-468d-4847-bb52-30824adc9dd5",
+ "pictory_share": "https://video.pictory.ai/24e6373a-468d-4847-bb52-30824adc9dd5/20261206181239636v5P4QtLKgqlhYCF",
+ "metricool_post_id": 456681302,
+ "duration_s": 25.2
+}
