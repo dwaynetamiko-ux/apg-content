@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-19",
+  "slot": "Sat 19 Dec 17:00",
+  "angle": "evergreen: That listing looks cheap. Check what it rents for first.",
+  "listing_id": 4673013,
+  "listing": "Apartment, 2-bed, Kings, Kingston & St. Andrew, J$21,900,000",
+  "comps": {
+    "median_2bed_sale_jmd": 45000000,
+    "n_sale": 736,
+    "median_2bed_rent_jmd": 220000,
+    "n_rent": 407,
+    "app_clip": "kingston-btl-2bed-comps-usd (median $1,387/mo, 392 listings)"
+  },
+  "fx": {
+    "gbp_jmd": 205.3812,
+    "gbp_usd": 1.294049
+  },
+  "gbp": {
+    "price": 106632,
+    "median_sale": 219103,
+    "median_rent": 1071
+  },
+  "scenes": [
+    "A two-bed in Kingston, Jamaica, listed at a hundred and seven thousand pounds. Most two-beds there sell for about two hundred and nineteen thousand.",
+    "Before you get excited, check what similar homes rent for. Typical Kingston two-beds rent for about a thousand and seventy pounds a month.",
+    "A low price is a question, not a deal.",
+    "Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio."
+  ],
+  "footage": [
+    "pictory:ai:pixverse5.6:adec8b0a-210f-43f0-bd1b-7caea1ad720d",
+    "app:kingston-btl-2bed-comps-usd"
+  ],
+  "music": "Held Together",
+  "voice": "Matilda 3017 speed 106",
+  "pictory_preview_job": "23e330bf-61ee-4549-932c-1d9a4e05cee4",
+  "status": "preview, awaiting Miko approval"
+}

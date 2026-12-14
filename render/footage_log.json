@@ -1,182 +1,189 @@
 {
- "2026-11-05-bedrooms": {
-  "date": "2026-11-05",
-  "clips": [
-   "lib:jamaica-coast-village-aerial",
-   "lib:jamaica-town-mountains-aerial",
-   "lib:counting-dollars-desk",
-   "lib:villa-pool-hills-aerial",
-   "lib:housekeeper-making-bed"
-  ]
- },
- "2026-11-07-supply": {
-  "date": "2026-11-07",
-  "clips": [
-   "lib:jamaica-coast-village-aerial",
-   "lib:jamaica-hillside-city-aerial",
-   "lib:jamaica-town-mountains-aerial",
-   "lib:pound-notes-falling",
-   "lib:black-woman-sofa-laptop-card"
-  ]
- },
- "2026-11-09-onebed": {
-  "date": "2026-11-09",
-  "clips": [
-   "lib:jamaica-resort-beach-aerial",
-   "lib:jamaica-town-mountains-aerial",
-   "lib:black-woman-sofa-laptop-card",
-   "lib:apartment-block-exterior",
-   "lib:two-housekeepers-making-bed"
-  ]
- },
- "2026-11-11-house-vs-apartment": {
-  "date": "2026-11-11",
-  "clips": [
-   "lib:jamaica-hillside-city-aerial",
-   "lib:house-pool-neighbourhood-aerial",
-   "lib:counting-dollars-desk",
-   "lib:calculator-hands-office",
-   "lib:black-man-tablet-office"
-  ]
- },
- "2026-11-13-nights-to-1000": {
-  "date": "2026-11-13",
-  "clips": [
-   "lib:jamaica-hillside-city-aerial",
-   "lib:jamaica-town-mountains-aerial",
-   "lib:black-woman-sofa-laptop-card",
-   "lib:calculator-notebook-hands",
-   "lib:housekeeper-making-bed"
-  ]
- },
- "2026-11-15-airbnb-yield-ranking": {
-  "date": "2026-11-15",
-  "clips": [
-   "lib:jamaica-town-mountains-aerial",
-   "lib:jamaica-hillside-city-aerial",
-   "lib:jamaica-coast-village-aerial",
-   "lib:black-woman-sofa-laptop-card",
-   "lib:two-housekeepers-making-bed"
-  ]
- },
- "2026-11-17-under-100k": {
-  "date": "2026-11-17",
-  "clips": [
-   "lib:jamaica-town-mountains-aerial",
-   "lib:house-pool-neighbourhood-aerial",
-   "lib:jamaica-hillside-city-aerial",
-   "lib:black-man-tablet-office"
-  ]
- },
- "2026-11-19-new-vs-established": {
-  "date": "2026-11-19",
-  "clips": [
-   "lib:jamaica-hillside-city-aerial",
-   "lib:apartment-interior-tour",
-   "lib:calculator-notebook-hands",
-   "lib:black-woman-sofa-laptop-card"
-  ]
- },
- "2026-11-21-payback-years": {
-  "date": "2026-11-21",
-  "clips": [
-   "lib:jamaica-town-mountains-aerial",
-   "lib:jamaica-hillside-city-aerial",
-   "lib:counting-pounds-calculator",
-   "lib:handing-keys-couple"
-  ]
- },
- "2026-11-23-gross-vs-net": {
-  "date": "2026-11-23",
-  "clips": [
-   "lib:jamaica-resort-beach-aerial",
-   "lib:housekeeper-making-bed",
-   "lib:calculator-notebook-hands"
-  ]
- },
- "2026-11-25-realtor-rent-answer": {
-  "date": "2026-11-25",
-  "clips": [
-   "pictory:getty:2154527508",
-   "pictory:storyblocks:4965726",
-   "pictory:storyblocks:346839089"
-  ]
- },
- "2026-11-27-check-the-rent": {
-  "date": "2026-11-27",
-  "clips": [
-   "pictory:getty:2221715573",
-   "pictory:getty:2291880151",
-   "pictory:getty:2277173748"
-  ]
- },
- "2026-11-29-realtor-airbnb-comps": {
-  "date": "2026-11-29",
-  "clips": [
-   "pictory:storyblocks:10745107",
-   "pictory:storyblocks:348560800",
-   "pictory:storyblocks:349015264"
-  ]
- },
- "_note": "Stock clips used per video (lib:<library name> / pixabay:<id>). render/house.py refuses any stock clip used by another video posted within 56 days and appends each new render here. App recordings are exempt. 28 Oct-3 Nov videos (old renderer) not recorded. From 25 Nov 2026 videos are made in Pictory: stock is recorded as pictory:<getty|storyblocks>:<id> (Getty id from the /id/<n>/ path, Storyblocks stockItemId) and checked by the run itself.",
- "2026-12-01-airbnb-or-long-let": {
-  "date": "2026-12-01",
-  "clips": [
-   "pictory:getty:2294810807",
-   "pictory:getty:2212965538",
-   "pictory:getty:2267860613"
-  ]
- },
- "2026-12-03-realtor-negril-occupancy": {
-  "date": "2026-12-03",
-  "clips": [
-   "pictory:ai:pixverse5.6:113742ea-0f70-483e-aace-0e94f5995175",
-   "pictory:getty:2278218129",
-   "pictory:getty:2166565265"
-  ]
- },
- "2026-12-05-airbnb-compliance-checks": {
-  "date": "2026-12-05",
-  "clips": [
-   "pictory:getty:2298725048",
-   "pictory:storyblocks:353924555",
-   "pictory:getty:2149074853"
-  ]
- },
- "2026-12-07-would-you-buy-1-mandeville": {
-  "date": "2026-12-07",
-  "clips": [
-   "pictory:ai:pixverse5.6:bdee3ced-0625-4932-bb56-d850996ed787",
-   "pictory:getty:2263230315"
-  ]
- },
- "2026-12-09-realtor-three-currencies": {
-  "date": "2026-12-09",
-  "clips": [
-   "pictory:ai:pixverse5.6:535487ec-cd4a-404c-8ecc-20bea5be716e",
-   "pictory:storyblocks:353234479"
-  ]
- },
- "2026-12-11-airbnb-low-occupancy": {
-  "date": "2026-12-11",
-  "clips": [
-   "pictory:ai:pixverse5.6:84921642-7db6-48b9-bcd4-c13d72be3864",
-   "pictory:getty:2262159007"
-  ]
- },
- "2026-12-15-would-you-buy-2-spanish-town": {
-  "date": "2026-12-15",
-  "clips": [
-   "pictory:ai:pixverse5.6:8ddbd882-b8e7-44b2-90ac-81157bf4c1b3",
-   "pictory:storyblocks:354037282",
-   "pictory:storyblocks:359304043"
-  ]
- },
- "2026-12-17-realtor-pdf-in-pounds": {
-  "date": "2026-12-17",
-  "clips": [
-   "pictory:ai:pixverse5.6:2a0b2a17-f181-43ea-aa6b-ec1e31d17373",
-   "pictory:storyblocks:353665385"
-  ]
- }
+  "2026-11-05-bedrooms": {
+    "date": "2026-11-05",
+    "clips": [
+      "lib:jamaica-coast-village-aerial",
+      "lib:jamaica-town-mountains-aerial",
+      "lib:counting-dollars-desk",
+      "lib:villa-pool-hills-aerial",
+      "lib:housekeeper-making-bed"
+    ]
+  },
+  "2026-11-07-supply": {
+    "date": "2026-11-07",
+    "clips": [
+      "lib:jamaica-coast-village-aerial",
+      "lib:jamaica-hillside-city-aerial",
+      "lib:jamaica-town-mountains-aerial",
+      "lib:pound-notes-falling",
+      "lib:black-woman-sofa-laptop-card"
+    ]
+  },
+  "2026-11-09-onebed": {
+    "date": "2026-11-09",
+    "clips": [
+      "lib:jamaica-resort-beach-aerial",
+      "lib:jamaica-town-mountains-aerial",
+      "lib:black-woman-sofa-laptop-card",
+      "lib:apartment-block-exterior",
+      "lib:two-housekeepers-making-bed"
+    ]
+  },
+  "2026-11-11-house-vs-apartment": {
+    "date": "2026-11-11",
+    "clips": [
+      "lib:jamaica-hillside-city-aerial",
+      "lib:house-pool-neighbourhood-aerial",
+      "lib:counting-dollars-desk",
+      "lib:calculator-hands-office",
+      "lib:black-man-tablet-office"
+    ]
+  },
+  "2026-11-13-nights-to-1000": {
+    "date": "2026-11-13",
+    "clips": [
+      "lib:jamaica-hillside-city-aerial",
+      "lib:jamaica-town-mountains-aerial",
+      "lib:black-woman-sofa-laptop-card",
+      "lib:calculator-notebook-hands",
+      "lib:housekeeper-making-bed"
+    ]
+  },
+  "2026-11-15-airbnb-yield-ranking": {
+    "date": "2026-11-15",
+    "clips": [
+      "lib:jamaica-town-mountains-aerial",
+      "lib:jamaica-hillside-city-aerial",
+      "lib:jamaica-coast-village-aerial",
+      "lib:black-woman-sofa-laptop-card",
+      "lib:two-housekeepers-making-bed"
+    ]
+  },
+  "2026-11-17-under-100k": {
+    "date": "2026-11-17",
+    "clips": [
+      "lib:jamaica-town-mountains-aerial",
+      "lib:house-pool-neighbourhood-aerial",
+      "lib:jamaica-hillside-city-aerial",
+      "lib:black-man-tablet-office"
+    ]
+  },
+  "2026-11-19-new-vs-established": {
+    "date": "2026-11-19",
+    "clips": [
+      "lib:jamaica-hillside-city-aerial",
+      "lib:apartment-interior-tour",
+      "lib:calculator-notebook-hands",
+      "lib:black-woman-sofa-laptop-card"
+    ]
+  },
+  "2026-11-21-payback-years": {
+    "date": "2026-11-21",
+    "clips": [
+      "lib:jamaica-town-mountains-aerial",
+      "lib:jamaica-hillside-city-aerial",
+      "lib:counting-pounds-calculator",
+      "lib:handing-keys-couple"
+    ]
+  },
+  "2026-11-23-gross-vs-net": {
+    "date": "2026-11-23",
+    "clips": [
+      "lib:jamaica-resort-beach-aerial",
+      "lib:housekeeper-making-bed",
+      "lib:calculator-notebook-hands"
+    ]
+  },
+  "2026-11-25-realtor-rent-answer": {
+    "date": "2026-11-25",
+    "clips": [
+      "pictory:getty:2154527508",
+      "pictory:storyblocks:4965726",
+      "pictory:storyblocks:346839089"
+    ]
+  },
+  "2026-11-27-check-the-rent": {
+    "date": "2026-11-27",
+    "clips": [
+      "pictory:getty:2221715573",
+      "pictory:getty:2291880151",
+      "pictory:getty:2277173748"
+    ]
+  },
+  "2026-11-29-realtor-airbnb-comps": {
+    "date": "2026-11-29",
+    "clips": [
+      "pictory:storyblocks:10745107",
+      "pictory:storyblocks:348560800",
+      "pictory:storyblocks:349015264"
+    ]
+  },
+  "_note": "Stock clips used per video (lib:<library name> / pixabay:<id>). render/house.py refuses any stock clip used by another video posted within 56 days and appends each new render here. App recordings are exempt. 28 Oct-3 Nov videos (old renderer) not recorded. From 25 Nov 2026 videos are made in Pictory: stock is recorded as pictory:<getty|storyblocks>:<id> (Getty id from the /id/<n>/ path, Storyblocks stockItemId) and checked by the run itself.",
+  "2026-12-01-airbnb-or-long-let": {
+    "date": "2026-12-01",
+    "clips": [
+      "pictory:getty:2294810807",
+      "pictory:getty:2212965538",
+      "pictory:getty:2267860613"
+    ]
+  },
+  "2026-12-03-realtor-negril-occupancy": {
+    "date": "2026-12-03",
+    "clips": [
+      "pictory:ai:pixverse5.6:113742ea-0f70-483e-aace-0e94f5995175",
+      "pictory:getty:2278218129",
+      "pictory:getty:2166565265"
+    ]
+  },
+  "2026-12-05-airbnb-compliance-checks": {
+    "date": "2026-12-05",
+    "clips": [
+      "pictory:getty:2298725048",
+      "pictory:storyblocks:353924555",
+      "pictory:getty:2149074853"
+    ]
+  },
+  "2026-12-07-would-you-buy-1-mandeville": {
+    "date": "2026-12-07",
+    "clips": [
+      "pictory:ai:pixverse5.6:bdee3ced-0625-4932-bb56-d850996ed787",
+      "pictory:getty:2263230315"
+    ]
+  },
+  "2026-12-09-realtor-three-currencies": {
+    "date": "2026-12-09",
+    "clips": [
+      "pictory:ai:pixverse5.6:535487ec-cd4a-404c-8ecc-20bea5be716e",
+      "pictory:storyblocks:353234479"
+    ]
+  },
+  "2026-12-11-airbnb-low-occupancy": {
+    "date": "2026-12-11",
+    "clips": [
+      "pictory:ai:pixverse5.6:84921642-7db6-48b9-bcd4-c13d72be3864",
+      "pictory:getty:2262159007"
+    ]
+  },
+  "2026-12-15-would-you-buy-2-spanish-town": {
+    "date": "2026-12-15",
+    "clips": [
+      "pictory:ai:pixverse5.6:8ddbd882-b8e7-44b2-90ac-81157bf4c1b3",
+      "pictory:storyblocks:354037282",
+      "pictory:storyblocks:359304043"
+    ]
+  },
+  "2026-12-17-realtor-pdf-in-pounds": {
+    "date": "2026-12-17",
+    "clips": [
+      "pictory:ai:pixverse5.6:2a0b2a17-f181-43ea-aa6b-ec1e31d17373",
+      "pictory:storyblocks:353665385"
+    ]
+  },
+  "2026-12-19-that-listing-looks-cheap-kingston": {
+    "date": "2026-12-19",
+    "clips": [
+      "pictory:ai:pixverse5.6:adec8b0a-210f-43f0-bd1b-7caea1ad720d",
+      "app:kingston-btl-2bed-comps-usd"
+    ]
+  }
 }
