@@ -3,8 +3,8 @@
  "track": "Would you buy this?",
  "series": "Would you buy this? #2",
  "music": "Dub Mojito (Reggae)",
- "pictory_preview_job": "61f9cad0-e7b2-4d58-b8c7-cf44e1a5bbac",
- "pictory_render_job": "463c64ec-36b3-4190-b38b-c7f0a87cd256",
+ "pictory_preview_job": "aa90e445-d502-4771-9b65-883cdd67efd5",
+ "pictory_render_job": "040b5269-7607-4d91-a186-825d0dfdcc1b",
  "tiktok_title": "Would You Buy This? #2",
  "opener": "AI (pixverse5.6), realistic Spanish Town street; no portrait Jamaican street stock in Pictory (14 Dec search)",
  "data": {
@@ -27,9 +27,9 @@
    "rent": 945
   }
  },
- "caption": "This 3-bed in Spanish Town, Jamaica is £105k (about $135k US). Would you buy it? 🇯🇲\nComment BUY or PASS 👇\n\nAsking price: £105k ($135k)\nTypical 3-bed rent in St Catherine: ~£730 a month ($945)\nGross yield: 8.4%, before costs\n\nRun your own numbers in the APG Deal Analyser, in £, $ or J$. Free to start — link in my bio.\n\n#WouldYouBuyThis #JamaicaProperty #JamaicanDiaspora #BuyingInJamaica #BuyToLet #RentalYield #SpanishTown #DiasporaInvestor",
+ "caption": "A 3-bed house in Spanish Town, Jamaica is £105k (about $135k US). Would you buy it? 🇯🇲\nComment BUY or PASS 👇\n\nAsking price: £105k ($135k)\nTypical 3-bed rent in St Catherine: ~£730 a month ($945)\nGross yield: 8.4%, before costs\n\nRun your own numbers in the APG Deal Analyser, in £, $ or J$. Free to start — link in my bio.\n\n#WouldYouBuyThis #JamaicaProperty #JamaicanDiaspora #BuyingInJamaica #BuyToLet #RentalYield #SpanishTown #DiasporaInvestor",
  "scenes_vo": [
-  "This three-bed in Spanish Town, Jamaica is a hundred and five thousand pounds. Similar homes rent for about seven hundred and thirty a month.",
+  "A three-bed house in Spanish Town, Jamaica is a hundred and five thousand pounds. Similar homes rent for about seven hundred and thirty a month.",
   "That's an eight point four percent gross yield, before costs.",
   "Would you buy it? Comment BUY or PASS. Follow for more.",
   "Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio."
@@ -41,8 +41,9 @@
  ],
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
- "metricool_post_id": 467516527,
- "pictory_share": "https://video.pictory.ai/463c64ec-36b3-4190-b38b-c7f0a87cd256/20261214113410503XKRPA8QVTiOTKxP",
- "duration_s": 26.0,
- "status": "draft, awaiting Miko's approval"
+ "metricool_post_id": 467539755,
+ "pictory_share": "https://video.pictory.ai/040b5269-7607-4d91-a186-825d0dfdcc1b/20261214115025364VUT3bO8GequTsjP",
+ "duration_s": 26.1,
+ "status": "draft, awaiting Miko's approval",
+ "edits_14dec": "Miko: opener is a street, not a 3-bed house, so wording changed from 'This 3-bed' to 'A 3-bed house'; re-rendered"
 }
