@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-17-realtor-pdf-in-pounds",
+ "track": "Realtor",
+ "music": "Crispy (Reggae)",
+ "pictory_preview_job": "b25be58f-f02a-42ea-beb2-17ac8adffe55",
+ "pictory_render_job": "d06f8a8e-a9e4-4c5d-9eba-4ad4b76e3a3e",
+ "app_clip": "pdf-report-jmd",
+ "tiktok_title": "Realtors: Send The Deal As A PDF",
+ "opener": "AI (pixverse5.6), 6-bed hillside house, Christiana, Manchester (example deal), Illustration label",
+ "data": {
+  "clip": "pdf-report-jmd shows gross income J$332,144/mo (£1,600)",
+  "fx": {
+   "gbp_jmd": 205.3812,
+   "gbp_usd": 1.294049,
+   "source": "currencyconvert.online: GBP/JMD 14 Dec 2026 11:00 UTC, GBP/USD 13 Dec 2026 12:00 UTC"
+  },
+  "usd": {
+   "gross_rent": 2070
+  }
+ },
+ "caption": "Realtors in Jamaica: your UK buyer wants the numbers in pounds 🇯🇲\n\nThis example deal rents for £1,600 a month gross (about $2,070 US). Export it from the APG Deal Analyser as a PDF in £, US$ or J$ and send it straight to your buyer.\n\nRealtors: do your overseas buyers ask for the numbers in writing? 👇\n\n#JamaicaRealtor #RealtorTips #RealEstateAgent #RealEstateJamaica #JamaicaProperty #JamaicanDiaspora\n\nDM me Realtor if interested in a Realtor plan 📩",
+ "scenes_vo": [
+  "Realtors in Jamaica: your UK buyer wants it in pounds. This deal rents for sixteen hundred pounds a month, gross.",
+  "Export it as a PDF, in pounds or Jamaican dollars, and send it straight to them.",
+  "DM me Realtor if interested in a Realtor plan.",
+  "Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio."
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:2a0b2a17-f181-43ea-aa6b-ec1e31d17373",
+  "pictory:storyblocks:353665385"
+ ],
+ "style": "pictory-20oct",
+ "voice": "Matilda (3017) speed 106",
+ "metricool_post_id": 467516978,
+ "pictory_share": "https://video.pictory.ai/d06f8a8e-a9e4-4c5d-9eba-4ad4b76e3a3e/202612141134276295ipyEeuRlgE3Flx",
+ "duration_s": 25.1,
+ "status": "draft, awaiting Miko's approval"
+}
