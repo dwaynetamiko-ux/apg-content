@@ -41,9 +41,10 @@
  ],
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
- "metricool_post_id": 467539755,
+ "metricool_post_id": 467552299,
  "pictory_share": "https://video.pictory.ai/040b5269-7607-4d91-a186-825d0dfdcc1b/20261214115025364VUT3bO8GequTsjP",
  "duration_s": 26.1,
- "status": "draft, awaiting Miko's approval",
- "edits_14dec": "Miko: opener is a street, not a 3-bed house, so wording changed from 'This 3-bed' to 'A 3-bed house'; re-rendered"
+ "status": "scheduled",
+ "edits_14dec": "Miko: opener is a street, not a 3-bed house, so wording changed from 'This 3-bed' to 'A 3-bed house'; re-rendered",
+ "approved": "Miko, 14 Dec 2026"
 }

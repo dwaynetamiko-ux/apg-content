@@ -31,9 +31,10 @@
  ],
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
- "metricool_post_id": 467549600,
+ "metricool_post_id": 467552314,
  "pictory_share": "https://video.pictory.ai/f2ae3b8a-e198-4ebe-8be6-fa9832a4afb0/202612141157274953YF4yvrs1rhYnWB",
  "duration_s": 25.1,
- "status": "draft, awaiting Miko's approval",
- "edits_14dec": "Miko: opening line now 'your UK buyer wants the figures in pounds'; re-rendered"
+ "status": "scheduled",
+ "edits_14dec": "Miko: opening line now 'your UK buyer wants the figures in pounds'; re-rendered",
+ "approved": "Miko, 14 Dec 2026"
 }
