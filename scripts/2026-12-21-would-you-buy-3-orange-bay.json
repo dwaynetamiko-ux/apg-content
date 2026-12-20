@@ -55,5 +55,6 @@
  },
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
- "status": "Metricool drafts, awaiting Miko approval"
+ "status": "Metricool drafts; FAILED frame check 20 Dec - do not publish until the opener is replaced",
+ "frame_check": "AI opener has a phone outline/notch baked in (the prompt said 'smartphone-style footage' - don't use that wording) and the house is hidden behind the headline and wall. Needs a new AI clip; 1-per-video cap reached, asked Miko."
 }
