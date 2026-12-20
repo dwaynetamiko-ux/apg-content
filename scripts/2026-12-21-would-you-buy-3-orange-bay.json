@@ -39,23 +39,24 @@
   "pictory:storyblocks:349043734",
   "pictory:getty:2281808696"
  ],
- "pictory_preview_job": "43eddd7a-e303-4cf8-b017-0c53c0fe5aed",
- "pictory_render_job": "05924117-597b-4da1-ab80-d6a793483a4d",
- "pictory_share": "https://video.pictory.ai/05924117-597b-4da1-ab80-d6a793483a4d/20261220184553996fcjE0sse58lVahr",
+ "pictory_preview_job": "5a81205b-6fbc-4508-b637-35b642fafbea",
+ "pictory_render_job": "81756f7b-99bc-4af2-b31c-66a9bbaa8f26",
+ "pictory_share": "https://video.pictory.ai/81756f7b-99bc-4af2-b31c-66a9bbaa8f26/20261220190354201047cJA3UKYNaPiX",
  "duration_s": 24.1,
- "youtube_clearance": "XBSH5EWRAHBQMNTJ",
+ "youtube_clearance": "WHTFL1BEIXL5X6MM",
  "metricool": {
   "tiktok_stories": {
-   "id": 477355651,
+   "id": 477376721,
    "uuid": "6617895869274737406"
   },
   "reels": {
-   "id": 477355663,
+   "id": 477376737,
    "uuid": "-1972205684732899514"
   }
  },
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
  "status": "Metricool drafts, awaiting Miko approval",
- "frame_check": "Passed 20 Dec (1 fps stills), no watermark"
+ "frame_check": "Passed 20 Dec (1 fps stills), no watermark",
+ "edits_20dec": "Miko: removed the 'App demo: a different example deal' label"
 }
