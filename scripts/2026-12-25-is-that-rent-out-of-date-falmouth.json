@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-25-is-that-rent-out-of-date-falmouth",
+ "track": "Use case (data freshness)",
+ "music": "Crispy (Reggae)",
+ "tiktok_title": "Is That Jamaica Rent Out Of Date?",
+ "app_clip": "stjames-longlet-comps-gbp",
+ "data": {
+  "median_rent_2bed_trelawny_jmd": 158350.945,
+  "rent_sample": 91,
+  "gbp_rent": 781,
+  "live_rentals_with_date": 2019,
+  "first_listed_over_1y_ago": 441,
+  "synced": "2026-12-20 17:14 UTC",
+  "fx": {
+   "gbp_jmd": 202.79,
+   "gbp_usd": 1.2771,
+   "source": "MigraPay mid-market 20 Dec 2026; GBP/USD 18 Dec 2026 close"
+  }
+ },
+ "scenes_vo": [
+  "Two-beds around Falmouth, Jamaica rent for about seven hundred and eighty-one pounds a month.",
+  "Is your figure out of date? One in five live rental ads first went up over a year ago.",
+  "Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio. Follow for more.",
+  "(end card, 2.0s, silent)"
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:514c35e3-1465-4c3b-90f6-59560df4fa51",
+  "pictory:getty:2236563732"
+ ],
+ "pictory_preview_job": "e4b4ab5b-d5b9-4fb1-ba25-92106094b140",
+ "pictory_render_job": "ef3d3a20-9717-4320-a279-dff11c9f74c6",
+ "pictory_share": "https://video.pictory.ai/ef3d3a20-9717-4320-a279-dff11c9f74c6/20261220183025124KWJZqboWyIzKXzd",
+ "duration_s": 22.3,
+ "youtube_clearance": "1FRNSID33ZOQLCYH",
+ "metricool": {
+  "tiktok_stories": {
+   "id": 477339605,
+   "uuid": "-3310938901905716277"
+  },
+  "reels": {
+   "id": 477339616,
+   "uuid": "-8243346200671533507"
+  }
+ },
+ "footage_test": true,
+ "style": "pictory-20oct",
+ "voice": "Matilda (3017) speed 106",
+ "frame_check": "Passed 20 Dec (1 fps stills)",
+ "status": "Metricool drafts, awaiting Miko approval"
+}

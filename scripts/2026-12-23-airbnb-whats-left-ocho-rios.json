@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-23-airbnb-whats-left-ocho-rios",
+ "track": "Use case",
+ "music": "Goa Dub (Reggae)",
+ "tiktok_title": "Jamaica Airbnb: What's Actually Left?",
+ "app_clip": "stann-shortlet-deal-gbp",
+ "data": {
+  "clip": "GBP 94/night, 70% occ (21 nights): gross revenue 1,974, cashflow after all costs 1,003",
+  "fx": {
+   "gbp_jmd": 202.79,
+   "gbp_usd": 1.2771,
+   "source": "MigraPay mid-market 20 Dec 2026; GBP/USD 18 Dec 2026 close"
+  }
+ },
+ "scenes_vo": [
+  "An Ocho Rios Airbnb in Jamaica takes nineteen hundred and seventy-four pounds a month. A thousand and three is left.",
+  "See every cost come off. Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio.",
+  "Judge a deal on what's left. Follow for more.",
+  "(end card, 2.0s, silent)"
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:a228e220-4fd0-48b5-ad91-f2804ba6d78d",
+  "pictory:getty:2269724697"
+ ],
+ "pictory_preview_job": "79098e62-0e95-4ffb-a978-e8a4de6568f1",
+ "pictory_render_job": "751ddf27-574b-4bd0-8791-9ff0e7ff957a",
+ "pictory_share": "https://video.pictory.ai/751ddf27-574b-4bd0-8791-9ff0e7ff957a/20261220183039157LSx2To1RRNXT9s2",
+ "duration_s": 23.0,
+ "youtube_clearance": "PRYFLX5L1ATQ4HYR",
+ "metricool": {
+  "tiktok_stories": {
+   "id": 477339569,
+   "uuid": "-5835880912780441716"
+  },
+  "reels": {
+   "id": 477339586,
+   "uuid": "4887690900466519938"
+  }
+ },
+ "footage_test": true,
+ "style": "pictory-20oct",
+ "voice": "Matilda (3017) speed 106",
+ "frame_check": "Passed 20 Dec (1 fps stills)",
+ "status": "Metricool drafts, awaiting Miko approval"
+}
