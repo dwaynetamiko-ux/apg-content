@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-21-would-you-buy-3-orange-bay",
+ "track": "Would you buy this?",
+ "series": "Would you buy this? #3",
+ "footage_test": true,
+ "music": "On A Spectrum (Reggae)",
+ "tiktok_title": "Would You Buy This? #3",
+ "app_clip": "btl-deal-currency-switch",
+ "opener": "AI (pixverse5.6), 2-bed bungalow on an Orange Bay street, Illustration label; no portrait Jamaican stock found 20 Dec",
+ "data": {
+  "listing_id": 4560797,
+  "listing": "House, 2-bed, Orange Bay, Hanover, asking J$31,000,000 (active, last checked 18 Dec 2026)",
+  "median_rent_2bed_hanover_jmd": 202263.05,
+  "rent_sample": 32,
+  "gross_yield_pct": 7.83,
+  "fx": {
+   "gbp_jmd": 202.79,
+   "gbp_usd": 1.2771,
+   "source": "MigraPay mid-market GBP/JMD 20 Dec 2026 17:07 UTC (Wise 202.23); GBP/USD 18 Dec 2026 close, poundsterlinglive + currency-converter.org.uk"
+  },
+  "gbp": {
+   "price": 152867,
+   "rent": 997
+  },
+  "usd": {
+   "price": 195227,
+   "rent": 1274
+  },
+  "freshness": "Supabase listings max scraped_at 2026-12-19 18:45 UTC (<=24h at run)"
+ },
+ "scenes_vo": [
+  "A two-bed house in Orange Bay, Jamaica, for a hundred and fifty-three thousand pounds.",
+  "Two-beds in Hanover rent for about nine hundred and ninety-seven a month.",
+  "Would you buy it? Comment BUY or PASS. Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio. Follow for more.",
+  "(end card, 2.0s, silent)"
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:cf17faeb-650f-4eec-9b37-70e9af799a32",
+  "pictory:getty:2281808696"
+ ],
+ "pictory_preview_job": "22132114-b40c-4b65-a221-85abdc2b1101",
+ "pictory_render_job": "723f5e23-2160-47ad-ae5e-62093c0847ca",
+ "pictory_share": "https://video.pictory.ai/723f5e23-2160-47ad-ae5e-62093c0847ca/20261220172838538cnAgn4MHtaGbKfy",
+ "duration_s": 24.4,
+ "youtube_clearance": "GJ2UJF9N7KWOD5R2",
+ "metricool": {
+  "tiktok_stories": {
+   "id": 477268720,
+   "uuid": "6617895869274737406"
+  },
+  "reels": {
+   "id": 477273374,
+   "uuid": "-1972205684732899514"
+  }
+ },
+ "style": "pictory-20oct",
+ "voice": "Matilda (3017) speed 106",
+ "status": "Metricool drafts, awaiting Miko approval"
+}

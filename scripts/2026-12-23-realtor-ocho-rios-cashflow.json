@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-23-realtor-ocho-rios-cashflow",
+ "track": "Realtor",
+ "footage_test": true,
+ "music": "Goa Dub (Reggae)",
+ "tiktok_title": "Realtors: What Does That Airbnb Clear?",
+ "app_clip": "stann-shortlet-deal-gbp",
+ "opener": "AI (pixverse5.6), hillside villa, Ocho Rios, Illustration label; no portrait Jamaican stock found 20 Dec",
+ "data": {
+  "clip": "stann-shortlet-deal-gbp: GBP 94/night, 70% occ, cashflow GBP 1,003/mo",
+  "fx": {
+   "gbp_jmd": 202.79,
+   "gbp_usd": 1.2771,
+   "source": "MigraPay mid-market GBP/JMD 20 Dec 2026 17:07 UTC (Wise 202.23); GBP/USD 18 Dec 2026 close, poundsterlinglive + currency-converter.org.uk"
+  },
+  "usd": {
+   "cashflow": 1281,
+   "nightly": 120
+  }
+ },
+ "scenes_vo": [
+  "Realtors in Jamaica: your buyer wants an Ocho Rios Airbnb. This example clears a thousand and three pounds a month.",
+  "Put in the nightly rate and occupancy, and the Deal Analyser shows the cashflow in pounds. Here, that's ninety-four pounds a night, seventy percent booked.",
+  "DM me Realtor if interested in a Realtor plan.",
+  "(end card, 2.0s, silent)"
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:a228e220-4fd0-48b5-ad91-f2804ba6d78d",
+  "pictory:getty:2303442945"
+ ],
+ "pictory_preview_job": "8b007196-4948-4388-bb53-9906b1ef960e",
+ "pictory_render_job": "fa3d2183-4036-48c5-bc20-061464cd08ca",
+ "pictory_share": "https://video.pictory.ai/fa3d2183-4036-48c5-bc20-061464cd08ca/20261220172836099ieyb7QOfY8Q8n9p",
+ "duration_s": 22.9,
+ "youtube_clearance": "9QIHIWMWFOJUWDZZ",
+ "metricool": {
+  "tiktok_stories": {
+   "id": 477268925,
+   "uuid": "-5835880912780441716"
+  },
+  "reels": {
+   "id": 477273390,
+   "uuid": "4887690900466519938"
+  }
+ },
+ "style": "pictory-20oct",
+ "voice": "Matilda (3017) speed 106",
+ "status": "Metricool drafts, awaiting Miko approval"
+}
