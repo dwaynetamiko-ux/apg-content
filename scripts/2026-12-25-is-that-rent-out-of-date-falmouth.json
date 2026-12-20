@@ -34,11 +34,11 @@
  "youtube_clearance": "1FRNSID33ZOQLCYH",
  "metricool": {
   "tiktok_stories": {
-   "id": 477339605,
+   "id": 477380960,
    "uuid": "-3310938901905716277"
   },
   "reels": {
-   "id": 477339616,
+   "id": 477380975,
    "uuid": "-8243346200671533507"
   }
  },
@@ -46,5 +46,6 @@
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
  "frame_check": "Passed 20 Dec (1 fps stills)",
- "status": "Metricool drafts, awaiting Miko approval"
+ "status": "scheduled",
+ "approved": "Miko, 20 Dec 2026"
 }

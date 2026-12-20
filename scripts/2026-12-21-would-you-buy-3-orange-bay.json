@@ -46,17 +46,18 @@
  "youtube_clearance": "WHTFL1BEIXL5X6MM",
  "metricool": {
   "tiktok_stories": {
-   "id": 477376721,
+   "id": 477380910,
    "uuid": "6617895869274737406"
   },
   "reels": {
-   "id": 477376737,
+   "id": 477380919,
    "uuid": "-1972205684732899514"
   }
  },
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
- "status": "Metricool drafts, awaiting Miko approval",
+ "status": "scheduled",
  "frame_check": "Passed 20 Dec (1 fps stills), no watermark",
- "edits_20dec": "Miko: removed the 'App demo: a different example deal' label"
+ "edits_20dec": "Miko: removed the 'App demo: a different example deal' label",
+ "approved": "Miko, 20 Dec 2026"
 }
