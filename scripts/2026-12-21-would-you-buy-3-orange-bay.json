@@ -6,13 +6,13 @@
  "music": "On A Spectrum (Reggae)",
  "tiktok_title": "Would You Buy This? #3",
  "app_clip": "btl-deal-currency-switch",
- "opener": "AI (pixverse5.6), 2-bed bungalow on an Orange Bay street, Illustration label; no portrait Jamaican stock found 20 Dec",
+ "opener": "Two real landscape Jamaica stock clips stacked above and below a green headline panel (Miko asked for stock instead of AI, 20 Dec)",
  "data": {
   "listing_id": 4560797,
   "listing": "House, 2-bed, Orange Bay, Hanover, asking J$31,000,000 (active, last checked 18 Dec 2026)",
-  "median_rent_2bed_hanover_jmd": 202263.05,
-  "rent_sample": 32,
-  "gross_yield_pct": 7.83,
+  "median_rent_2bed_hanover_jmd": 199016.51,
+  "rent_sample": 31,
+  "gross_yield_pct": 7.7,
   "fx": {
    "gbp_jmd": 202.79,
    "gbp_usd": 1.2771,
@@ -20,41 +20,42 @@
   },
   "gbp": {
    "price": 152867,
-   "rent": 997
+   "rent": 981
   },
   "usd": {
    "price": 195227,
-   "rent": 1274
+   "rent": 1253
   },
-  "freshness": "Supabase listings max scraped_at 2026-12-19 18:45 UTC (<=24h at run)"
+  "freshness": "Supabase synced 2026-12-20 17:14 UTC"
  },
  "scenes_vo": [
   "A two-bed house in Orange Bay, Jamaica, for a hundred and fifty-three thousand pounds.",
-  "Two-beds in Hanover rent for about nine hundred and ninety-seven a month.",
+  "Two-beds in Hanover rent for about nine hundred and eighty-one a month.",
   "Would you buy it? Comment BUY or PASS. Run your own numbers free with the APG Deal Analyser, in pounds, US dollars or Jamaican dollars. Link in my bio. Follow for more.",
   "(end card, 2.0s, silent)"
  ],
  "footage": [
-  "pictory:ai:pixverse5.6:cf17faeb-650f-4eec-9b37-70e9af799a32",
+  "pictory:storyblocks:349045200",
+  "pictory:storyblocks:349043734",
   "pictory:getty:2281808696"
  ],
- "pictory_preview_job": "22132114-b40c-4b65-a221-85abdc2b1101",
- "pictory_render_job": "723f5e23-2160-47ad-ae5e-62093c0847ca",
- "pictory_share": "https://video.pictory.ai/723f5e23-2160-47ad-ae5e-62093c0847ca/20261220172838538cnAgn4MHtaGbKfy",
- "duration_s": 24.4,
- "youtube_clearance": "GJ2UJF9N7KWOD5R2",
+ "pictory_preview_job": "43eddd7a-e303-4cf8-b017-0c53c0fe5aed",
+ "pictory_render_job": "05924117-597b-4da1-ab80-d6a793483a4d",
+ "pictory_share": "https://video.pictory.ai/05924117-597b-4da1-ab80-d6a793483a4d/20261220184553996fcjE0sse58lVahr",
+ "duration_s": 24.1,
+ "youtube_clearance": "XBSH5EWRAHBQMNTJ",
  "metricool": {
   "tiktok_stories": {
-   "id": 477268720,
+   "id": 477355651,
    "uuid": "6617895869274737406"
   },
   "reels": {
-   "id": 477273374,
+   "id": 477355663,
    "uuid": "-1972205684732899514"
   }
  },
  "style": "pictory-20oct",
  "voice": "Matilda (3017) speed 106",
- "status": "Metricool drafts; FAILED frame check 20 Dec - do not publish until the opener is replaced",
- "frame_check": "AI opener has a phone outline/notch baked in (the prompt said 'smartphone-style footage' - don't use that wording) and the house is hidden behind the headline and wall. Needs a new AI clip; 1-per-video cap reached, asked Miko."
+ "status": "Metricool drafts, awaiting Miko approval",
+ "frame_check": "Passed 20 Dec (1 fps stills), no watermark"
 }
