@@ -1,5 +1,9 @@
 # APG weekly TikTok video run — playbook
 
+> **NO REALTOR VIDEOS (Miko, 20 Dec 2026). This overrides every realtor instruction below.** Never make a video aimed at realtors or estate agents. Every video is for buyers and investors: problems the Deal Analyser solves, app use cases, data freshness, and "Would you buy this?". The realtor track sections below are kept for history only.
+
+> **AI OPENER PROMPTS (20 Dec 2026 run).** Don't write "smartphone-style footage": it produced a clip with a phone outline and notch baked in. Ask for full-bleed footage with no borders, frame or device, and put the house in the middle third so the headline doesn't cover it. To check real frames, run the "Reference frames" workflow on the draft's static.metricool.com media URL.
+
 > **CONTENT MIX FROM 22 NOV 2026 (Miko): NO STAT VIDEOS until Miko says otherwise.** Each run makes only:
 > - **App use-case videos** (about half): a real problem a diaspora buyer has, and how the APG Deal Analyser solves it. See "Use-case track" in section 4.
 > - **Realtor videos** (about half): how Jamaican realtors use the Deal Analyser with overseas buyers. See "Realtor track" in section 4.
