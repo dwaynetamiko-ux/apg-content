@@ -2,6 +2,8 @@
 
 > **NO REALTOR VIDEOS (Miko, 20 Dec 2026). This overrides every realtor instruction below.** Never make a video aimed at realtors or estate agents. Every video is for buyers and investors: problems the Deal Analyser solves, app use cases, data freshness, and "Would you buy this?". The realtor track sections below are kept for history only.
 
+> **ASK FOR APP FOOTAGE FIRST (Miko, 20 Dec 2026).** If a video needs a fresh recording of the app analysing its deal (no existing clip shows that deal, parish and figures), tell Miko exactly what to record BEFORE starting that video, and wait for the recording or his go-ahead. Don't use a recording of a different deal to fill the gap.
+
 > **STOCK OPENER THAT FILLS THE FRAME (Miko, 20 Dec 2026).** Real Jamaican stock is landscape only. Stack two landscape clips as media elements (100% wide, top 0% and top 68%) with the headline on a green panel between them. After the preview builds, set each stock element's `library` to `story_blocks` or `getty` with update_preview_elements: they default to `uploaded`, which could leave the preview watermark in the render.
 
 > **AI OPENER PROMPTS (20 Dec 2026 run).** Don't write "smartphone-style footage": it produced a clip with a phone outline and notch baked in. Ask for full-bleed footage with no borders, frame or device, and put the house in the middle third so the headline doesn't cover it. To check real frames, run the "Reference frames" workflow on the draft's static.metricool.com media URL.
