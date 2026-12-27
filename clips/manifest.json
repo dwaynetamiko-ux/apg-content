@@ -166,5 +166,31 @@
       "JMD"
     ],
     "shows": "SA (Owned) deal, nightly rate J$17,713, 17% platform commission: occupancy slider 70% -> J$250,696/mo cashflow, ROI 8.78%; 65% -> J$235,994, 8.27%; 50% -> J$162,485, 5.69%; 38% -> J$103,678, 3.63%; 81% -> J$294,801, 10.33%."
+  },
+  "boscobel-btl-deal-gbp": {
+    "secs": 5.3,
+    "topic": [
+      "long let",
+      "deal analysis",
+      "St Mary",
+      "Boscobel",
+      "GBP",
+      "purchase costs"
+    ],
+    "shows": "Edited cut (inputs at 6x, then results at 1x) of Miko's 27 Dec recording: BTL Single Let, Boscobel St Mary, cash, price £123,000, refurb £5,000, stamp duty & transfer tax £2,770, legal £4,240, survey £500, rent £783/mo, void 21%: monthly cashflow £489, ROI 4.33%, gross yield 7.64%, total capital deployed £135,510."
+  },
+  "boscobel-sa-deal-gbp": {
+    "secs": 6.7,
+    "topic": [
+      "Airbnb",
+      "short-term rental",
+      "deal analysis",
+      "St Mary",
+      "Boscobel",
+      "GBP",
+      "AirROI",
+      "occupancy"
+    ],
+    "shows": "Edited cut (3x then 1x) of Miko's 27 Dec recording: SA (Owned), Boscobel St Mary, cash, price £123,000, furnishing £5,000, stamp duty & transfer tax £2,770, legal £4,240, survey £500; AirROI estimate (25 similar 2-bed short-lets, updated 27 Dec): £124/night (typical £86-£149), 45% occupancy, £20,113/yr; platform 17%, cleaning income £120, utilities £180, cleaning £80, maintenance £80, insurance £60, management £0: monthly cashflow £1,161, ROI 10.28%, gross yield 15.23%, total capital £135,510."
   }
 }

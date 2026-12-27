@@ -2,12 +2,70 @@
  "id": "2026-12-30-airbnb-or-long-let-boscobel",
  "track": "Use case (Airbnb vs long let, same house)",
  "slot": "Wed 30 Dec 2026 19:30 Europe/London",
- "status": "waiting for Miko's re-recorded app footage (requested 27 Dec with exact inputs)",
+ "status": "draft, awaiting Miko's approval",
  "listing_id": 3113446,
  "listing": "House, 2-bed, Boscobel, St. Mary, J$25,000,000",
- "inputs_requested": {"price_gbp": 123000, "stamp_transfer_gbp": 2770, "legal_gbp": 4240, "survey_gbp": 500, "refurb_gbp": 5000, "furnishing_gbp": 5000, "btl_rent_gbp": 783, "rent_basis": "St Mary 2-bed median J$159,008, 21 live rentals, FX 203.0488", "sa": "AirROI Use these figures, St Mary > Boscobel, 2 bed"},
+ "inputs_requested": {
+  "price_gbp": 123000,
+  "stamp_transfer_gbp": 2770,
+  "legal_gbp": 4240,
+  "survey_gbp": 500,
+  "refurb_gbp": 5000,
+  "furnishing_gbp": 5000,
+  "btl_rent_gbp": 783,
+  "rent_basis": "St Mary 2-bed median J$159,008, 21 live rentals, FX 203.0488",
+  "sa": "AirROI Use these figures, St Mary > Boscobel, 2 bed"
+ },
  "opener_ai_clip": "https://d1mmmaei2a3xig.cloudfront.net/videos/user/Google_104700393686932564698/0b1b55a0-7230-452c-84e3-575e93a732dc.mp4",
  "opener_ai_job": "c4ec3bc0-658d-4b5c-8756-bf868badd2b1",
  "opener_prompt": "Boscobel St Mary residential road, concrete-block homes, red zinc roofs, grilles, green hills, no sea (pixverse5.6, 9:16, 8s)",
- "superseded_recording": "First Recording A (27 Dec, rent typed £900) not used: Miko chose to re-record"
+ "superseded_recording": "First recording (rent £900) and second BTL recording (price £12,300, stamp duty £0) not used",
+ "footage_test": true,
+ "music": "Goa Dub (Reggae), volume 0.1",
+ "tiktok_title": "Airbnb Or Long Let In Boscobel?",
+ "app_clips": [
+  "boscobel-btl-deal-gbp",
+  "boscobel-sa-deal-gbp"
+ ],
+ "figures": {
+  "price_gbp": 123000,
+  "price_usd": 157489,
+  "btl_cashflow_gbp": 489,
+  "btl_cashflow_usd": 626,
+  "btl_gross_yield_pct": 7.64,
+  "sa_nightly_gbp": 124,
+  "sa_occupancy_pct": 45,
+  "sa_comps": 25,
+  "sa_cashflow_gbp": 1161,
+  "sa_cashflow_usd": 1487,
+  "total_capital_gbp": 135510,
+  "fx": {
+   "gbp_jmd": 203.0488,
+   "gbp_usd": 1.2804
+  }
+ },
+ "scenes_vo": [
+  "Boscobel, Jamaica. A hundred and twenty-three thousand pounds. Airbnb or long let?",
+  "Long let: four eighty-nine a month after costs.",
+  "Airbnb, at a hundred and twenty-four a night: eleven sixty-one a month after costs.",
+  "Which would you pick?",
+  "Run your own numbers free. Link in my bio. (logo end card)"
+ ],
+ "duration_s": 22.4,
+ "pictory_preview_job": "2d0a6403-8031-4261-950c-3a59d4ce45b6",
+ "pictory_render_job": "627754b1-1483-45f6-abca-759e14305a37",
+ "pictory_share": "https://video.pictory.ai/627754b1-1483-45f6-abca-759e14305a37/20261227181109687253CKpOF6sMfMpR",
+ "youtube_clearance": "OHMQGIQUQDPJ2CWJ",
+ "metricool": {
+  "tiktok_stories": {
+   "id": 488570219,
+   "uuid": "3929576785211965730"
+  },
+  "reels": {
+   "id": 488570380,
+   "uuid": "-3888980360715089280"
+  },
+  "media": "https://static.metricool.com/planner/202612/7118084-file-10198042650647442093.mp4"
+ },
+ "frame_check": "27 Dec 1fps stills of Metricool media: £123k large on frame 0, no fade, margins clear; app scenes full-screen with matching Boscobel figures; CTA only in last 3.4s"
 }

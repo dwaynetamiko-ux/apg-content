@@ -213,5 +213,13 @@
     "clips": [
       "pictory:ai:pixverse5.6:e7c96f7d-c767-405e-894f-55202bc3fcef"
     ]
+  },
+  "2026-12-30-airbnb-or-long-let-boscobel": {
+    "date": "2026-12-30",
+    "clips": [
+      "pictory:ai:pixverse5.6:0b1b55a0-7230-452c-84e3-575e93a732dc",
+      "app:boscobel-btl-deal-gbp",
+      "app:boscobel-sa-deal-gbp"
+    ]
   }
 }
