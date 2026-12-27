@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-28-would-you-buy-4-montego-bay",
+ "track": "Would you buy this?",
+ "series": "Would you buy this? #4",
+ "footage_test": true,
+ "slot": "Mon 28 Dec 2026 17:30 Europe/London",
+ "music": "Dub Mojito (Reggae), volume 0.1",
+ "tiktok_title": "Would You Buy This? #4",
+ "app_clip": null,
+ "app_clip_note": "No app scene: no recording shows this deal (0b rule 4), and the series format needs none",
+ "opener": "pixverse5.6 AI clip, full-screen 9:16 Montego Bay residential street, no sea",
+ "opener_prompt": "Photo-realistic, bright midday sunshine, real-looking camera footage of a quiet residential hillside street in Montego Bay, Jamaica. Two-storey concrete family houses ... no sea ... full-bleed vertical, no borders (see run log)",
+ "data": {
+  "listing_id": 6143403,
+  "listing": "House, 2-bed, Montego Bay, St. James, asking J$29,000,000 (active, last checked 24 Dec 2026)",
+  "median_rent_2bed_st_james_jmd": 160000,
+  "rent_sample": 119,
+  "gross_yield_pct": 6.62,
+  "fx": {
+   "gbp_jmd": 203.0488,
+   "gbp_usd": 1.2804,
+   "source": "currencyconvert.online GBP/JMD 27 Dec 2026 17:00 UTC; GBP/USD poundsterlinglive 25 Dec 2026 close"
+  },
+  "gbp": {
+   "price": 142823,
+   "rent": 788
+  },
+  "usd": {
+   "price": 182871,
+   "rent": 1009
+  },
+  "freshness": "Supabase listings last scraped 2026-12-26 17:02 UTC (queried 27 Dec 17:02 UTC)"
+ },
+ "scenes_vo": [
+  "A two-bed house in Montego Bay, Jamaica, for a hundred and forty-three thousand pounds. Would you buy it?",
+  "Similar two-beds in Saint James rent for about seven hundred and eighty-eight pounds a month. That's a six point six percent gross yield, before costs.",
+  "Would you buy it? Comment BUY or PASS.",
+  "Run your own numbers free. Link in my bio.",
+  "(end card 1.4s, silent)"
+ ],
+ "footage": [
+  "pictory:ai:pixverse5.6:e7c96f7d-c767-405e-894f-55202bc3fcef"
+ ],
+ "ai_job": "3ee46018-0106-4292-b7ac-bcb6bb1915bc",
+ "ai_credits": 19.2,
+ "pictory_preview_job": "07e58d02-0e03-406a-9c8e-fd4033b8cc7f",
+ "pictory_render_job": "a954643e-68c2-4ecf-8804-c40ab37b7f1d",
+ "duration_s": 22.4,
+ "style": "full-screen opener + figures panel + question card + CTA + end card",
+ "voice": "Matilda (3017) speed 106",
+ "status": "draft, awaiting Miko's approval",
+ "pictory_share": "https://video.pictory.ai/a954643e-68c2-4ecf-8804-c40ab37b7f1d/20261227172345762zvCkzYLf4yakcig",
+ "youtube_clearance": "WL6TZ7DECHPMMTVC",
+ "metricool": {
+  "tiktok_stories": {
+   "id": 488503136,
+   "uuid": "-5756750179787387699"
+  },
+  "reels": {
+   "id": 488503239,
+   "uuid": "101295834668747716"
+  },
+  "media": "https://static.metricool.com/planner/202612/7118084-file-15868608039648425339.mp4"
+ },
+ "frame_check": "27 Dec, 1 fps stills of the Metricool media: frame 0 shows £143k in large digits, no fade, inside a green panel at 29-52% height with 8% side margins; clear of the right-hand buttons and bottom caption area. CTA only from 18.4s (last 4.0s). Flag: AI street has tiled roofs/Mediterranean feel"
+}
