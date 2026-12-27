@@ -1,0 +1,63 @@
+{
+ "id": "2027-01-01-how-much-cash-negril",
+ "track": "Use case (cash needed: purchase costs)",
+ "footage_test": true,
+ "slot": "Fri 1 Jan 2027 20:00 Europe/London",
+ "status": "draft, awaiting Miko's approval",
+ "listing_id": 7000262,
+ "listing": "House, 2-bed, Negril, Westmoreland, US$125,000 (J$19.9m), active",
+ "tiktok_title": "How Much Cash For A Negril 2-Bed?",
+ "music": "One Drop (Reggae/Dub), volume 0.1",
+ "opener_ai_clip": "pictory:ai:pixverse5.6:3b1cdfef-2480-4615-b66e-c21f0ac28300",
+ "opener_ai_job": "60c17209-a92c-4d89-9c70-ef0f146ebe73",
+ "opener_prompt": "Inland residential lane in Negril, pastel block homes, zinc roofs, grilles, palms, no sea (pixverse5.6 9:16 8s)",
+ "app_clips": [
+  "negril-sa-costs-gbp",
+  "negril-sa-capital-gbp"
+ ],
+ "figures": {
+  "price_gbp": 97600,
+  "costs_gbp": 11070,
+  "stamp_transfer": 2200,
+  "legal": 3370,
+  "survey": 500,
+  "furnishing": 5000,
+  "cash_needed_gbp": 108670,
+  "cash_needed_usd": 139141,
+  "sa_nightly_gbp": 107,
+  "sa_occupancy_pct": 43,
+  "sa_comps": 25,
+  "sa_cashflow_gbp": 875,
+  "sa_cashflow_usd": 1120,
+  "fx": {
+   "gbp_jmd": 203.0488,
+   "gbp_usd": 1.2804
+  },
+  "cost_basis": "2% transfer tax (buyer-paid worst case, GPG; Gleaner says usually seller) + 0.25% registration share; attorney 3% + 15% GCT (Gleaner 23 Jun 2026); survey and furnishing as Miko's previous recording"
+ },
+ "scenes_vo": [
+  "Negril, Jamaica. Ninety-eight thousand pounds. How much cash do you really need?",
+  "Add stamp duty, legal fees, survey and furnishing.",
+  "That's a hundred and nine thousand in cash. As an Airbnb, it leaves eight seventy-five a month after costs.",
+  "Did you budget for that?",
+  "Run your own numbers free. Link in my bio. (logo card)"
+ ],
+ "duration_s": 22.9,
+ "pictory_preview_job": "40251f4a-7b85-4f93-8348-e05dfa4d07be",
+ "pictory_render_job": "b7ba87b2-9091-444e-836c-8b2a22a9bd3f",
+ "pictory_share": "https://video.pictory.ai/b7ba87b2-9091-444e-836c-8b2a22a9bd3f/20261227183135105vb64VI3Y6DarD6t",
+ "youtube_clearance": "5QDMCFKZJMLPHYGP",
+ "metricool": {
+  "tiktok_stories": {
+   "id": 488597688,
+   "uuid": "-915409203345471394"
+  },
+  "reels": {
+   "id": 488598027,
+   "uuid": "-1760813312930528970"
+  },
+  "media": "https://static.metricool.com/planner/202612/7118084-file-1766822080403802555.mp4"
+ },
+ "frame_check": "27 Dec 1fps stills: £98k large on frame 0, no fade, margins clear; app scenes full-screen with Negril figures; CTA only in last 3.4s",
+ "unused": "BTL recording of the same Negril house (rent £750, not requested; no 15+ Westmoreland 2-bed rental sample)"
+}

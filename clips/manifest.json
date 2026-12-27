@@ -192,5 +192,30 @@
       "occupancy"
     ],
     "shows": "Edited cut (3x then 1x) of Miko's 27 Dec recording: SA (Owned), Boscobel St Mary, cash, price £123,000, furnishing £5,000, stamp duty & transfer tax £2,770, legal £4,240, survey £500; AirROI estimate (25 similar 2-bed short-lets, updated 27 Dec): £124/night (typical £86-£149), 45% occupancy, £20,113/yr; platform 17%, cleaning income £120, utilities £180, cleaning £80, maintenance £80, insurance £60, management £0: monthly cashflow £1,161, ROI 10.28%, gross yield 15.23%, total capital £135,510."
+  },
+  "negril-sa-costs-gbp": {
+    "secs": 2.9,
+    "topic": [
+      "purchase costs",
+      "Airbnb",
+      "Negril",
+      "Westmoreland",
+      "GBP",
+      "cash needed"
+    ],
+    "shows": "Cut of Miko's 27 Dec recording: SA (Owned), Negril Westmoreland, cash; purchase price £97,600, refurb/furnishing £5,000, stamp duty & transfer tax £2,200, legal £3,370, survey £500, then scrolls up to the deal header. (Avoid later parts of the raw recording: AirROI panel still showed Boscobel £124.)"
+  },
+  "negril-sa-capital-gbp": {
+    "secs": 6.4,
+    "topic": [
+      "cash needed",
+      "capital deployed",
+      "Airbnb",
+      "Negril",
+      "Westmoreland",
+      "AirROI",
+      "GBP"
+    ],
+    "shows": "Cut of Miko's 27 Dec recording: Capital deployed (price £97,600, furnishing £5,000, stamp duty & transfer tax £2,200, legal £3,370, survey £500, total £108,670) -> AirROI Westmoreland > Negril 2-bed estimate (25 similar short-lets, updated 27 Dec): £107/night (typical £78-£131), 43% occupancy, £16,903/yr -> SA results: monthly cashflow £875, ROI 9.66%, gross yield 15.67%. Management fee £0."
   }
 }

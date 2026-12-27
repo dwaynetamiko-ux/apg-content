@@ -221,5 +221,13 @@
       "app:boscobel-btl-deal-gbp",
       "app:boscobel-sa-deal-gbp"
     ]
+  },
+  "2027-01-01-how-much-cash-negril": {
+    "date": "2027-01-01",
+    "clips": [
+      "pictory:ai:pixverse5.6:3b1cdfef-2480-4615-b66e-c21f0ac28300",
+      "app:negril-sa-costs-gbp",
+      "app:negril-sa-capital-gbp"
+    ]
   }
 }
