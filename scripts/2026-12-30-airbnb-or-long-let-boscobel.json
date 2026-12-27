@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-30-airbnb-or-long-let-boscobel",
+ "track": "Use case (Airbnb vs long let, same house)",
+ "slot": "Wed 30 Dec 2026 19:30 Europe/London",
+ "status": "waiting for Miko's re-recorded app footage (requested 27 Dec with exact inputs)",
+ "listing_id": 3113446,
+ "listing": "House, 2-bed, Boscobel, St. Mary, J$25,000,000",
+ "inputs_requested": {"price_gbp": 123000, "stamp_transfer_gbp": 2770, "legal_gbp": 4240, "survey_gbp": 500, "refurb_gbp": 5000, "furnishing_gbp": 5000, "btl_rent_gbp": 783, "rent_basis": "St Mary 2-bed median J$159,008, 21 live rentals, FX 203.0488", "sa": "AirROI Use these figures, St Mary > Boscobel, 2 bed"},
+ "opener_ai_clip": "https://d1mmmaei2a3xig.cloudfront.net/videos/user/Google_104700393686932564698/0b1b55a0-7230-452c-84e3-575e93a732dc.mp4",
+ "opener_ai_job": "c4ec3bc0-658d-4b5c-8756-bf868badd2b1",
+ "opener_prompt": "Boscobel St Mary residential road, concrete-block homes, red zinc roofs, grilles, green hills, no sea (pixverse5.6, 9:16, 8s)",
+ "superseded_recording": "First Recording A (27 Dec, rent typed £900) not used: Miko chose to re-record"
+}
