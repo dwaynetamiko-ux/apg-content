@@ -3,7 +3,7 @@
  "track": "Use case (cash needed: purchase costs)",
  "footage_test": true,
  "slot": "Fri 1 Jan 2027 20:00 Europe/London",
- "status": "draft, awaiting Miko's approval",
+ "status": "scheduled",
  "listing_id": 7000262,
  "listing": "House, 2-bed, Negril, Westmoreland, US$125,000 (J$19.9m), active",
  "tiktok_title": "How Much Cash For A Negril 2-Bed?",
@@ -49,15 +49,16 @@
  "youtube_clearance": "5QDMCFKZJMLPHYGP",
  "metricool": {
   "tiktok_stories": {
-   "id": 488597688,
+   "id": 488609518,
    "uuid": "-915409203345471394"
   },
   "reels": {
-   "id": 488598027,
+   "id": 488609528,
    "uuid": "-1760813312930528970"
   },
   "media": "https://static.metricool.com/planner/202612/7118084-file-1766822080403802555.mp4"
  },
  "frame_check": "27 Dec 1fps stills: £98k large on frame 0, no fade, margins clear; app scenes full-screen with Negril figures; CTA only in last 3.4s",
- "unused": "BTL recording of the same Negril house (rent £750, not requested; no 15+ Westmoreland 2-bed rental sample)"
+ "unused": "BTL recording of the same Negril house (rent £750, not requested; no 15+ Westmoreland 2-bed rental sample)",
+ "approved": "Miko, 27 Dec 2026"
 }

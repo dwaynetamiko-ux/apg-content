@@ -48,19 +48,20 @@
  "duration_s": 22.4,
  "style": "full-screen opener + figures panel + question card + CTA + end card",
  "voice": "Matilda (3017) speed 106",
- "status": "draft, awaiting Miko's approval",
+ "status": "scheduled",
  "pictory_share": "https://video.pictory.ai/a954643e-68c2-4ecf-8804-c40ab37b7f1d/20261227172345762zvCkzYLf4yakcig",
  "youtube_clearance": "WL6TZ7DECHPMMTVC",
  "metricool": {
   "tiktok_stories": {
-   "id": 488503136,
+   "id": 488609465,
    "uuid": "-5756750179787387699"
   },
   "reels": {
-   "id": 488503239,
+   "id": 488609480,
    "uuid": "101295834668747716"
   },
   "media": "https://static.metricool.com/planner/202612/7118084-file-15868608039648425339.mp4"
  },
- "frame_check": "27 Dec, 1 fps stills of the Metricool media: frame 0 shows £143k in large digits, no fade, inside a green panel at 29-52% height with 8% side margins; clear of the right-hand buttons and bottom caption area. CTA only from 18.4s (last 4.0s). Flag: AI street has tiled roofs/Mediterranean feel"
+ "frame_check": "27 Dec, 1 fps stills of the Metricool media: frame 0 shows £143k in large digits, no fade, inside a green panel at 29-52% height with 8% side margins; clear of the right-hand buttons and bottom caption area. CTA only from 18.4s (last 4.0s). Flag: AI street has tiled roofs/Mediterranean feel",
+ "approved": "Miko, 27 Dec 2026"
 }

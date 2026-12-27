@@ -2,7 +2,7 @@
  "id": "2026-12-30-airbnb-or-long-let-boscobel",
  "track": "Use case (Airbnb vs long let, same house)",
  "slot": "Wed 30 Dec 2026 19:30 Europe/London",
- "status": "draft, awaiting Miko's approval",
+ "status": "scheduled",
  "listing_id": 3113446,
  "listing": "House, 2-bed, Boscobel, St. Mary, J$25,000,000",
  "inputs_requested": {
@@ -58,14 +58,15 @@
  "youtube_clearance": "OHMQGIQUQDPJ2CWJ",
  "metricool": {
   "tiktok_stories": {
-   "id": 488570219,
+   "id": 488609493,
    "uuid": "3929576785211965730"
   },
   "reels": {
-   "id": 488570380,
+   "id": 488609503,
    "uuid": "-3888980360715089280"
   },
   "media": "https://static.metricool.com/planner/202612/7118084-file-10198042650647442093.mp4"
  },
- "frame_check": "27 Dec 1fps stills of Metricool media: £123k large on frame 0, no fade, margins clear; app scenes full-screen with matching Boscobel figures; CTA only in last 3.4s"
+ "frame_check": "27 Dec 1fps stills of Metricool media: £123k large on frame 0, no fade, margins clear; app scenes full-screen with matching Boscobel figures; CTA only in last 3.4s",
+ "approved": "Miko, 27 Dec 2026"
 }
